@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "deliverable week 4C#/1.0.0": {
+        "runtime": {
+          "deliverable week 4C#.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "deliverable week 4C#/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

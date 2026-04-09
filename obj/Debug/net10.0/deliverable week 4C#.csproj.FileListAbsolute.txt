@@ -1,0 +1,15 @@
+/Users/julien-pierregoyetche/projects/deliverable week 4C#/bin/Debug/net10.0/deliverable week 4C#
+/Users/julien-pierregoyetche/projects/deliverable week 4C#/bin/Debug/net10.0/deliverable week 4C#.deps.json
+/Users/julien-pierregoyetche/projects/deliverable week 4C#/bin/Debug/net10.0/deliverable week 4C#.runtimeconfig.json
+/Users/julien-pierregoyetche/projects/deliverable week 4C#/bin/Debug/net10.0/deliverable week 4C#.dll
+/Users/julien-pierregoyetche/projects/deliverable week 4C#/bin/Debug/net10.0/deliverable week 4C#.pdb
+/Users/julien-pierregoyetche/projects/deliverable week 4C#/obj/Debug/net10.0/deliverable week 4C#.GeneratedMSBuildEditorConfig.editorconfig
+/Users/julien-pierregoyetche/projects/deliverable week 4C#/obj/Debug/net10.0/deliverable week 4C#.AssemblyInfoInputs.cache
+/Users/julien-pierregoyetche/projects/deliverable week 4C#/obj/Debug/net10.0/deliverable week 4C#.AssemblyInfo.cs
+/Users/julien-pierregoyetche/projects/deliverable week 4C#/obj/Debug/net10.0/deliverable week 4C#.csproj.CoreCompileInputs.cache
+/Users/julien-pierregoyetche/projects/deliverable week 4C#/obj/Debug/net10.0/deliverable week 4C#.sourcelink.json
+/Users/julien-pierregoyetche/projects/deliverable week 4C#/obj/Debug/net10.0/deliverable week 4C#.dll
+/Users/julien-pierregoyetche/projects/deliverable week 4C#/obj/Debug/net10.0/refint/deliverable week 4C#.dll
+/Users/julien-pierregoyetche/projects/deliverable week 4C#/obj/Debug/net10.0/deliverable week 4C#.pdb
+/Users/julien-pierregoyetche/projects/deliverable week 4C#/obj/Debug/net10.0/deliverable week 4C#.genruntimeconfig.cache
+/Users/julien-pierregoyetche/projects/deliverable week 4C#/obj/Debug/net10.0/ref/deliverable week 4C#.dll
